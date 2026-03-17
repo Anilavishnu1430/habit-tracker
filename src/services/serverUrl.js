@@ -1,0 +1,1 @@
+export const serverURL = 'https://habit-tracker-server-4sr0.onrender.com'
